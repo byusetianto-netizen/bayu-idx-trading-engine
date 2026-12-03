@@ -1,6 +1,6 @@
 {
   "version": "V1.3A",
-  "snapshot_date": "2026-10-30",
+  "snapshot_date": "2026-12-03",
   "official_idx_source": "https://www.idx.co.id/en/listed-companies/company-profiles/",
   "official_idx_fetch": {
     "status": "FETCH_FAILED",
@@ -9,7 +9,7 @@
     "error": "403 Client Error: Forbidden for url: https://www.idx.co.id/en/listed-companies/company-profiles/"
   },
   "official_current_universe_count": 0,
-  "daily_snapshot_universe_count": 949,
+  "daily_snapshot_universe_count": 930,
   "local_price_ticker_count": 95,
   "official_and_local": 0,
   "official_missing_local_price": 0,
