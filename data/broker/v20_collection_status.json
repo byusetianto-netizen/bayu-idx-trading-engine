@@ -1,17 +1,17 @@
 {
   "status": "SUCCESS",
   "selected_tickers": [
-    "CMPP",
-    "CMRY",
-    "CNKO",
-    "CNMA",
-    "COAL"
+    "COCO",
+    "COIN",
+    "CPIN",
+    "CPRO",
+    "CRAB"
   ],
   "selected_count": 5,
-  "rows_received": 0,
-  "rows_total": 4825,
+  "rows_received": 156,
+  "rows_total": 4981,
   "errors": [],
-  "quota_remaining": "145",
+  "quota_remaining": "140",
   "provider": "indexalpha",
-  "updated_at": "2026-12-08T02:25:54.825378+00:00"
+  "updated_at": "2026-12-08T23:41:20.271917+00:00"
 }
