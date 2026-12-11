@@ -1,17 +1,17 @@
 {
   "status": "SUCCESS",
   "selected_tickers": [
-    "CRSN",
-    "CSAP",
-    "CSIS",
-    "CSMI",
-    "CSRA"
+    "CTBN",
+    "CTRA",
+    "CTTH",
+    "CUAN",
+    "CYBR"
   ],
   "selected_count": 5,
   "rows_received": 0,
   "rows_total": 4981,
   "errors": [],
-  "quota_remaining": "135",
+  "quota_remaining": "130",
   "provider": "indexalpha",
-  "updated_at": "2026-12-10T03:27:24.991785+00:00"
+  "updated_at": "2026-12-11T06:02:16.864718+00:00"
 }
