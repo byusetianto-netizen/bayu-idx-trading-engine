@@ -1,17 +1,17 @@
 {
   "status": "SUCCESS",
   "selected_tickers": [
-    "DEWI",
-    "DFAM",
-    "DGIK",
-    "DGNS",
-    "DGWG"
+    "DIGI",
+    "DILD",
+    "DIVA",
+    "DKFT",
+    "DKHH"
   ],
   "selected_count": 5,
-  "rows_received": 0,
-  "rows_total": 4981,
+  "rows_received": 103,
+  "rows_total": 5084,
   "errors": [],
-  "quota_remaining": "115",
+  "quota_remaining": "110",
   "provider": "indexalpha",
-  "updated_at": "2026-12-16T06:02:58.592715+00:00"
+  "updated_at": "2026-12-16T21:18:17.114087+00:00"
 }
