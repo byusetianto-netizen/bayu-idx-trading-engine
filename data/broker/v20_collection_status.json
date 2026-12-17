@@ -1,17 +1,17 @@
 {
   "status": "SUCCESS",
   "selected_tickers": [
-    "DIGI",
-    "DILD",
-    "DIVA",
-    "DKFT",
-    "DKHH"
+    "DLTA",
+    "DMAS",
+    "DMMX",
+    "DMND",
+    "DNAR"
   ],
   "selected_count": 5,
-  "rows_received": 103,
-  "rows_total": 5084,
+  "rows_received": 92,
+  "rows_total": 5176,
   "errors": [],
-  "quota_remaining": "110",
+  "quota_remaining": "105",
   "provider": "indexalpha",
-  "updated_at": "2026-12-16T21:18:17.114087+00:00"
+  "updated_at": "2026-12-17T17:59:27.229426+00:00"
 }
