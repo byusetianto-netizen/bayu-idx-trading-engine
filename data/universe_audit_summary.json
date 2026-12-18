@@ -1,11 +1,11 @@
 {
-  "master_tickers": 930,
+  "master_tickers": 932,
   "price_data_tickers": 95,
   "overlap_tickers": 95,
-  "coverage_pct": 10.22,
-  "price_latest_date": "2026-12-15",
+  "coverage_pct": 10.19,
+  "price_latest_date": "2026-12-16",
   "tickers_with_200plus_rows": 95,
-  "new_current_tickers_without_price_history": 835,
+  "new_current_tickers_without_price_history": 837,
   "local_only_tickers": 0,
   "status": "RESEARCH_ONLY_UNTIL_PIT_SECURITY_MASTER_IS_COMPLETE"
 }
