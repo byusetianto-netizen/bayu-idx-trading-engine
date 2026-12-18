@@ -1,17 +1,17 @@
 {
   "status": "SUCCESS",
   "selected_tickers": [
-    "DLTA",
-    "DMAS",
-    "DMMX",
-    "DMND",
-    "DNAR"
+    "DNET",
+    "DOID",
+    "DOOH",
+    "DOSS",
+    "DPNS"
   ],
   "selected_count": 5,
-  "rows_received": 92,
-  "rows_total": 5176,
+  "rows_received": 110,
+  "rows_total": 5286,
   "errors": [],
-  "quota_remaining": "105",
+  "quota_remaining": "100",
   "provider": "indexalpha",
-  "updated_at": "2026-12-17T17:59:27.229426+00:00"
+  "updated_at": "2026-12-18T17:47:33.062774+00:00"
 }
