@@ -1,17 +1,17 @@
 {
   "status": "SUCCESS",
   "selected_tickers": [
-    "DNET",
-    "DOID",
-    "DOOH",
-    "DOSS",
-    "DPNS"
+    "DPUM",
+    "DRMA",
+    "DSFI",
+    "DSNG",
+    "DSSA"
   ],
   "selected_count": 5,
-  "rows_received": 110,
-  "rows_total": 5286,
+  "rows_received": 135,
+  "rows_total": 5421,
   "errors": [],
-  "quota_remaining": "100",
+  "quota_remaining": "95",
   "provider": "indexalpha",
-  "updated_at": "2026-12-18T17:47:33.062774+00:00"
+  "updated_at": "2026-12-21T21:12:59.342876+00:00"
 }
