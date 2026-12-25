@@ -1,17 +1,17 @@
 {
   "status": "SUCCESS",
   "selected_tickers": [
-    "ELSA",
-    "ELTY",
-    "EMAS",
-    "EMDE",
-    "EMTK"
+    "ENAK",
+    "ENRG",
+    "ENZO",
+    "EPAC",
+    "EPMT"
   ],
   "selected_count": 5,
   "rows_received": 0,
   "rows_total": 5576,
   "errors": [],
-  "quota_remaining": "80",
+  "quota_remaining": "75",
   "provider": "indexalpha",
-  "updated_at": "2026-12-24T19:04:30.548128+00:00"
+  "updated_at": "2026-12-25T18:54:41.464299+00:00"
 }
