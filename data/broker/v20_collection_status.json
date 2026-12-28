@@ -1,17 +1,17 @@
 {
   "status": "SUCCESS",
   "selected_tickers": [
-    "ENAK",
-    "ENRG",
-    "ENZO",
-    "EPAC",
-    "EPMT"
+    "ERAA",
+    "ERAL",
+    "ERTX",
+    "ESIP",
+    "ESSA"
   ],
   "selected_count": 5,
-  "rows_received": 0,
-  "rows_total": 5576,
+  "rows_received": 149,
+  "rows_total": 5725,
   "errors": [],
-  "quota_remaining": "75",
+  "quota_remaining": "70",
   "provider": "indexalpha",
-  "updated_at": "2026-12-25T18:54:41.464299+00:00"
+  "updated_at": "2026-12-28T22:50:30.768044+00:00"
 }
