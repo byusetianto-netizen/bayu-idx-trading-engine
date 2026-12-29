@@ -1,17 +1,18 @@
 {
-  "updated_at": "2026-12-29T04:38:54.342366+07:00",
+  "updated_at": "2026-12-30T01:59:43.170753+07:00",
   "source": "yfinance",
-  "old_last_date": "2026-12-23",
-  "new_last_date": "2026-12-28",
-  "ihsg_last_date": "2026-12-28",
-  "requested_start": "2026-12-24",
-  "requested_end": "2026-12-29",
+  "old_last_date": "2026-12-28",
+  "new_last_date": "2026-12-29",
+  "ihsg_last_date": "2026-12-29",
+  "requested_start": "2026-12-29",
+  "requested_end": "2026-12-30",
   "new_days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "ticker_count": 95,
-  "latest_date_ticker_count": 95,
+  "latest_date_ticker_count": 86,
   "legacy_blank_ticker_rows_removed": 0,
   "blank_ticker_rows_final": 0,
-  "rows": 373105
+  "rows": 373191
 }
