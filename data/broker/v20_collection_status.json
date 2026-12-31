@@ -1,17 +1,17 @@
 {
   "status": "SUCCESS",
   "selected_tickers": [
-    "FAPA",
-    "FAST",
-    "FASW",
-    "FILM",
-    "FIMP"
+    "FIRE",
+    "FISH",
+    "FITT",
+    "FLMC",
+    "FMII"
   ],
   "selected_count": 5,
-  "rows_received": 84,
+  "rows_received": 0,
   "rows_total": 5890,
   "errors": [],
-  "quota_remaining": "60",
+  "quota_remaining": "55",
   "provider": "indexalpha",
-  "updated_at": "2026-12-30T23:20:51.105080+00:00"
+  "updated_at": "2026-12-31T20:03:23.936563+00:00"
 }
