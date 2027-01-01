@@ -1,17 +1,17 @@
 {
   "status": "SUCCESS",
   "selected_tickers": [
-    "FIRE",
-    "FISH",
-    "FITT",
-    "FLMC",
-    "FMII"
+    "FOLK",
+    "FOOD",
+    "FORE",
+    "FORU",
+    "FPNI"
   ],
   "selected_count": 5,
   "rows_received": 0,
   "rows_total": 5890,
   "errors": [],
-  "quota_remaining": "55",
+  "quota_remaining": "50",
   "provider": "indexalpha",
-  "updated_at": "2026-12-31T20:03:23.936563+00:00"
+  "updated_at": "2027-01-01T20:14:19.862783+00:00"
 }
